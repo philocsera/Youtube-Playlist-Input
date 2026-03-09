@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>기본 플레이리스트 선택</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; padding: 16px; }
+    button { padding: 8px 12px; }
+    select { min-width: 280px; padding: 6px; }
+    .muted { color: #666; }
+  </style>
+</head>
+<body>
+  <h2>기본 플레이리스트 선택</h2>
+  <p class="muted">※ ‘나중에 볼 동영상(WL)’은 API로 추가할 수 없습니다. 본인이 만든 플레이리스트를 선택하세요.</p>
+  <p>
+    <button id="refresh">내 플레이리스트 불러오기</button>
+  </p>
+  <p>
+    <select id="playlistSelect">
+      <option value="">플레이리스트를 불러오세요</option>
+    </select>
+    <button id="save">저장</button>
+  </p>
+  <div id="status"></div>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

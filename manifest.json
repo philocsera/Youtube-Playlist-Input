@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Add YouTube Video to Playlist (Right-Click)",
+  "version": "1.0.1",
+  "description": "우클릭으로 선택/링크/페이지의 유튜브 URL을 내 플레이리스트에 추가",
+  "permissions": ["storage", "contextMenus", "identity"],
+  "host_permissions": [
+    "https://www.googleapis.com/*",
+    "https://accounts.google.com/*"
+  ],
+  "action": { "default_title": "Add to YouTube Playlist" },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "oauth2": {
+    "client_id": "419061632830-b1f9i3f4gvfh0j5ba1emhgkvdimtf58c.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/youtube",
+      "https://www.googleapis.com/auth/youtube.force-ssl"
+    ]
+  }
+}
